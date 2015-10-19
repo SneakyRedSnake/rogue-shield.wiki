@@ -4,3 +4,4 @@
 
 ### Animation
 * [Walking Animation](http://manningkrull.com/pixel-art/walking.php)
+* [Gimp tutorial](https://www.youtube.com/watch?v=XkjM67yHNvo)
