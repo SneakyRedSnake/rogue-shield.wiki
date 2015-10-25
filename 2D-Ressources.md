@@ -5,3 +5,6 @@
 ### Animation
 * [Walking Animation](http://manningkrull.com/pixel-art/walking.php)
 * [Gimp tutorial](https://www.youtube.com/watch?v=XkjM67yHNvo)
+
+### Pixel Art !
+* [Video Tuto](https://www.youtube.com/watch?v=wBHZcECS0dk&index=1&list=PLG0tvJ_jRDIVqRSjelh_uyuZpREN-T4ZF)
